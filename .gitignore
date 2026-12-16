@@ -5,3 +5,9 @@ AGENTS.md
 todo.md
 todo-nov-2026.md
 portfolio-todo-final-2026-11.md
+
+# Photography source JPEGs stay local; publish generated WebP variants.
+/photography/**/*.jpg
+/photography/**/*.jpeg
+/photography/**/*.JPG
+/photography/**/*.JPEG
